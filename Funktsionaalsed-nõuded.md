@@ -26,5 +26,6 @@
 25. Kasutajal on võimalik vaadata tabelit kõikide olemasolevate grafititega
 26. Kasutajal on võimalik otsida tabelist grafitit teksti järgi
 27. Kasutajal on võimalik grafitite tabelis grafiti nimele vajutades minna lehele, kus näidatakse rohkem infot grafiti kohta
+28. Kasutaja saab välja logida
 
 //MÕTE - saab märkida grafitite kohta, et neid ei ole enam alles...
