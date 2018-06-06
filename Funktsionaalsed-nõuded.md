@@ -27,5 +27,7 @@
 26. Kasutajal on võimalik otsida tabelist grafitit teksti järgi
 27. Kasutajal on võimalik grafitite tabelis grafiti nimele vajutades minna lehele, kus näidatakse rohkem infot grafiti kohta
 28. Kasutaja saab välja logida
+29. Kasutaja valitud keel jäetakse meelde ning järgmisel korral sisse logides/sisenedes on keel juba valitud
+30. Kasutaja käest küsitakse luba kaamera kasutamiseks, andmete lugemiseks ja kirjutamiseks ning asukoha saamiseks
 
 //MÕTE - saab märkida grafitite kohta, et neid ei ole enam alles...
